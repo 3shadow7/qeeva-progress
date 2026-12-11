@@ -1,0 +1,523 @@
+{
+ "branch": "build-django-as-what-db-schema-looks-like-cloude",
+ "keep_days": 30,
+ "written_at": "2026-12-11T18:36:03Z",
+ "rows": [
+  {
+   "at": "2026-11-13T23:48:12Z",
+   "subject": "chore(backend): reset Qeeva-Backend to a fresh Django 5.2 LTS project"
+  },
+  {
+   "at": "2026-11-14T10:55:41Z",
+   "subject": "feat(backend): project foundation - env settings, Supabase JWT auth, tooling, tests"
+  },
+  {
+   "at": "2026-11-14T15:43:00Z",
+   "subject": "fix(backend): make test settings independent of a local .env file"
+  },
+  {
+   "at": "2026-11-14T15:58:33Z",
+   "subject": "feat(accounts): profiles, username_reservations, user_settings with RLS lock-down"
+  },
+  {
+   "at": "2026-11-14T16:10:50Z",
+   "subject": "chore(backend): docker-compose PostgreSQL 17 for the database tests"
+  },
+  {
+   "at": "2026-11-14T16:46:48Z",
+   "subject": "ci: run backend checks on GitHub Actions (PostgreSQL 17, Python 3.13 and 3.14)"
+  },
+  {
+   "at": "2026-11-14T16:46:48Z",
+   "subject": "docs(backend): agent manual, decision log, schema blueprint, Arabic guide"
+  },
+  {
+   "at": "2026-11-14T16:55:27Z",
+   "subject": "docs: align the agent manual with the plans folder; add two backend plans"
+  },
+  {
+   "at": "2026-11-14T17:24:04Z",
+   "subject": "docs: record decisions D-092..D-097, update root AGENTS.md, add alignment plan"
+  },
+  {
+   "at": "2026-11-14T17:58:29Z",
+   "subject": "docs: move the decision log to plans/decisions and recover D-018 and D-030"
+  },
+  {
+   "at": "2026-11-14T17:59:46Z",
+   "subject": "fix(backend): read \"localhost\" in a database URL as 127.0.0.1"
+  },
+  {
+   "at": "2026-11-14T22:47:58Z",
+   "subject": "Docs: fix stale agent and doc files outside Qeeva-Backend (D-101)"
+  },
+  {
+   "at": "2026-11-14T22:53:33Z",
+   "subject": "feat(backend): add the finance tables (months, incomes, items, cards, merge dismissals)"
+  },
+  {
+   "at": "2026-11-15T06:57:48Z",
+   "subject": "feat(backend): add the month calculation layer (pure Python, no endpoint)"
+  },
+  {
+   "at": "2026-11-15T06:59:23Z",
+   "subject": "fast push from me as humen"
+  },
+  {
+   "at": "2026-11-15T11:16:17Z",
+   "subject": "docs: decisions D-103 to D-117, feature-data map, AGENTS.md \"where we stopped\""
+  },
+  {
+   "at": "2026-11-15T11:25:39Z",
+   "subject": "push from me as humen"
+  },
+  {
+   "at": "2026-11-15T11:50:27Z",
+   "subject": "docs: D-117, D-118 approved; D-119 gap rule; data map progress"
+  },
+  {
+   "at": "2026-11-15T11:55:02Z",
+   "subject": "docs: D-119 approved: the month's money fills the funds gap first"
+  },
+  {
+   "at": "2026-11-15T20:12:27Z",
+   "subject": "docs: D-111 approved, D-119 unified editing rule, D-120 global undo idea"
+  },
+  {
+   "at": "2026-11-16T22:15:08Z",
+   "subject": "docs: D-121 notifications table, D-122 working time stays hours, D-123 month-with-funds popup, designed tables"
+  },
+  {
+   "at": "2026-11-16T22:45:17Z",
+   "subject": "docs: D-123 rewritten to match the Angular month behavior, Advanced switch for the delete-item confirm, ideas list"
+  },
+  {
+   "at": "2026-11-16T22:56:42Z",
+   "subject": "docs: D-123 open point decided (ignored month = its funds do not count), History table notes, two ideas"
+  },
+  {
+   "at": "2026-11-16T23:08:01Z",
+   "subject": "docs: progress summary and AGENTS.md refresh (sections 8, 9, 10)"
+  },
+  {
+   "at": "2026-11-17T08:54:00Z",
+   "subject": "docs: D-124 income lines copy to the next month automatically for both modes"
+  },
+  {
+   "at": "2026-11-17T09:04:00Z",
+   "subject": "docs: D-125 yearly income lines (counted in the month they arrive); two or more questions per message"
+  },
+  {
+   "at": "2026-11-17T09:41:08Z",
+   "subject": "chore: stop tracking patch files (they stay on disk)"
+  },
+  {
+   "at": "2026-11-17T09:52:25Z",
+   "subject": "chore(0025): add scripts/apply-patches.sh (opt-in --clean) and the patch workflow rules"
+  },
+  {
+   "at": "2026-11-17T10:04:44Z",
+   "subject": "docs(0026): D-126 hours columns may be empty, D-127 month boundary deferred, D-109 point 5 approved"
+  },
+  {
+   "at": "2026-11-17T10:34:25Z",
+   "subject": "docs(0027): D-128 hourly rate setting, D-129 manual hours accept parts of an hour, D-127 confirmed"
+  },
+  {
+   "at": "2026-11-17T10:47:56Z",
+   "subject": "docs(0028): D-130 percentage tax live, D-131 total funds, D-132 taxes add up; Zakat added; D-107 and D-125 approved"
+  },
+  {
+   "at": "2026-11-17T10:59:32Z",
+   "subject": "docs(0029): D-133 gold and silver holdings, D-134 typed threshold; his original Zakat words added to D-113"
+  },
+  {
+   "at": "2026-11-17T17:15:31Z",
+   "subject": "docs(0030): D-135 to D-140 yearly tax with Ignore, Zakat switch and popup, live wealth, hidden classes, weight items"
+  },
+  {
+   "at": "2026-11-17T17:52:11Z",
+   "subject": "docs(0031): D-141 Zakat group card with paid toggles, D-142 online gold and silver prices; item grouping stays postponed"
+  },
+  {
+   "at": "2026-11-17T18:29:10Z",
+   "subject": "docs(0032): D-143 animals in the Zakat feature, D-144 currency dropdown, D-145 paying moves the money"
+  },
+  {
+   "at": "2026-11-17T18:51:39Z",
+   "subject": "docs(0033): D-146 Zakat first payment due one year after the point; tax total and two decimals confirmed"
+  },
+  {
+   "at": "2026-11-19T10:53:34Z",
+   "subject": "docs(0034): D-147 to D-152 Zakat school and Hijri year, decimals setting, calendar months, Area 5 closed"
+  },
+  {
+   "at": "2026-11-19T11:17:53Z",
+   "subject": "docs(0035): D-153 welcome and fast clear idea, D-154 Zakat due date near a month start; D-149 and D-150 confirmed; Area 6 started"
+  },
+  {
+   "at": "2026-11-19T11:36:00Z",
+   "subject": "docs(0036): D-155 gifts to the funds with a name, D-156 one add card with two tabs, D-157 debts as moves of the funds"
+  },
+  {
+   "at": "2026-11-19T12:08:40Z",
+   "subject": "docs(0037): D-158 Reconcile Balance, D-159 debt dates and reminders, D-160 gifts given, D-161 debts in Zakat; D-156 confirmed"
+  },
+  {
+   "at": "2026-11-21T00:35:29Z",
+   "subject": "docs(0038): D-162 to D-166 Zakat redesign: silver nisab, black-market rate, daily lunar counter, year end as if paid, debts by due date"
+  },
+  {
+   "at": "2026-11-21T01:20:36Z",
+   "subject": "docs(0039): D-167 Zakat group card with one item per year, D-168 Zakat on money only; daily check and rate source settled"
+  },
+  {
+   "at": "2026-11-21T01:34:52Z",
+   "subject": "docs(0040): D-169 Zakat off hides and keeps the data, once-per-user delete of old Zakat items; D-158 confirmed; Area 6 closed"
+  },
+  {
+   "at": "2026-11-21T01:41:42Z",
+   "subject": "docs(0041): blueprint audit: refresh the not-computed list, note approved additions to the formulas, update still-to-design"
+  },
+  {
+   "at": "2026-11-21T01:53:17Z",
+   "subject": "docs(0042): D-170 Zakat check runs while off, D-171 delete button is a fresh start, D-172 clean blueprint and final table list"
+  },
+  {
+   "at": "2026-11-22T22:46:10Z",
+   "subject": "docs(0043): D-173 to D-175 pending list: one pending_entries table, confirmed rows stay linked, month of its own date; Area 7 closed"
+  },
+  {
+   "at": "2026-11-22T23:04:27Z",
+   "subject": "docs(0044): D-176 deleted rows kept 45 days with the device, D-177 guest data moves into the account, D-178 sign-in prompt after 5 cards"
+  },
+  {
+   "at": "2026-11-22T23:19:36Z",
+   "subject": "docs(0045): D-179 app_config for changeable numbers and texts, D-180 sync conflicts kept with a calm notice, D-181 restore from the item card"
+  },
+  {
+   "at": "2026-11-22T23:32:39Z",
+   "subject": "docs(0046): D-182 automatic sync, D-183 several devices are paid, D-184 read-only sharing with trusted people"
+  },
+  {
+   "at": "2026-11-22T23:50:44Z",
+   "subject": "docs(0047): D-185 free plan one device, D-186 first viewer free, D-187 main device keeps working when the plan ends"
+  },
+  {
+   "at": "2026-11-23T00:09:03Z",
+   "subject": "docs(0048): D-188 My plan place, D-189 viewer invite code and area switches with for_user unchanged, D-190 last visit in Advanced; Area 8 closed"
+  },
+  {
+   "at": "2026-11-23T00:22:44Z",
+   "subject": "docs(0049): D-191 invitations both ways and self-view, D-192 plan_events history, D-193 pre-build app_config review"
+  },
+  {
+   "at": "2026-11-23T00:35:24Z",
+   "subject": "docs(0050): D-194 waitlist table and the marketing target, D-195 account deletion grace period; D-191 self-view confirmed"
+  },
+  {
+   "at": "2026-11-23T00:50:49Z",
+   "subject": "docs(0051): D-196 audit log of sensitive actions, D-197 nothing deleted from the pending list"
+  },
+  {
+   "at": "2026-11-23T01:01:39Z",
+   "subject": "docs(0052): D-198 export as one Excel file with a hide switch, D-199 growth control proposal for an MVP"
+  },
+  {
+   "at": "2026-11-23T01:21:28Z",
+   "subject": "docs(0053): D-200 MVP first behind the waitlist; simpler sign-up gate, export hidden by default, pending text stays in the pending row"
+  },
+  {
+   "at": "2026-11-23T09:22:20Z",
+   "subject": "docs(0054): D-201 pending entries deleted on confirm or dismiss, pending_seen_ids keeps bank and card ids; MVP gate and scope confirmed"
+  },
+  {
+   "at": "2026-11-23T09:39:17Z",
+   "subject": "docs(0055): D-202 user_consents, D-203 pending ids erased with a matching import window, Community to version 2; Area 9 closed"
+  },
+  {
+   "at": "2026-11-23T20:36:40Z",
+   "subject": "docs(0056): pre-build table review with every column's purpose; D-204 bank imports start on the link day"
+  },
+  {
+   "at": "2026-11-23T21:04:35Z",
+   "subject": "docs(0057): design complete (D-205), nine more app_config keys (D-206), MVP build plan"
+  },
+  {
+   "at": "2026-11-23T21:06:36Z",
+   "subject": "feat(0058): store money in thousandths for every user (D-149, build stage 1)"
+  },
+  {
+   "at": "2026-11-24T10:06:36Z",
+   "subject": "feat(0059): app_config with its admin page and user_consents (build stage 2)"
+  },
+  {
+   "at": "2026-11-24T10:23:04Z",
+   "subject": "feat(0060): devices, the sync columns and Django's tables locked (build stage 3)"
+  },
+  {
+   "at": "2026-11-24T10:39:36Z",
+   "subject": "feat(0061): fund_entries, notifications, reduction_minor and the daily cleanup (build stage 4)"
+  },
+  {
+   "at": "2026-11-24T11:06:16Z",
+   "subject": "feat(0062): admin dashboard for all data, docs moved to plans/, ROADMAP (phase 1 done)"
+  },
+  {
+   "at": "2026-11-26T08:22:13Z",
+   "subject": "docs(0063): idea of a Telegram status bot for the owner after the n8n work"
+  },
+  {
+   "at": "2026-11-29T10:16:59Z",
+   "subject": "docs(0064): D-218 team tool later, D-219 n8n work logged automatically, D-220 deadlines accepted"
+  },
+  {
+   "at": "2026-11-29T10:39:25Z",
+   "subject": "docs(0065): D-221 feedback_entries, D-222 one-click email confirmation, D-223 a Git tag per phase"
+  },
+  {
+   "at": "2026-11-29T11:07:04Z",
+   "subject": "docs(0066): D-224 one site with the waitlist inside, D-225 form to Django, D-226 landing texts in code, D-227 waitlist to guest to account"
+  },
+  {
+   "at": "2026-11-29T13:34:03Z",
+   "subject": "docs(0067): D-228 site online on 2027-01-01, D-229 founding offer with friends, D-230 form fields, D-231 low-plan protection"
+  },
+  {
+   "at": "2026-11-29T14:05:09Z",
+   "subject": "docs(0068): D-232 sign-in with no password, D-233 feedback box on the landing page, D-234 hosting on Render, D-235 e-mail service"
+  },
+  {
+   "at": "2026-11-29T14:31:40Z",
+   "subject": "docs(0069): D-236 the domain qeeva.app, D-237 Angular stays SSR, e-mail sending explained"
+  },
+  {
+   "at": "2026-11-29T16:11:46Z",
+   "subject": "feat(0070): main_test_script.py runs every backend check; D-238 leaving Supabase after the first months"
+  },
+  {
+   "at": "2026-11-29T16:34:43Z",
+   "subject": "feat(0071): main_test_script --no-db and its guide; D-239 accounts with a password"
+  },
+  {
+   "at": "2026-11-29T19:08:01Z",
+   "subject": "docs(0072): D-240 the password rules; the account flow approved; the test period not decided"
+  },
+  {
+   "at": "2026-11-29T19:13:01Z",
+   "subject": "docs(0073): D-240 update, passwords of 15 characters or more"
+  },
+  {
+   "at": "2026-11-29T19:23:42Z",
+   "subject": "docs(0074): where the n8n talk stands; the password screen simplified"
+  },
+  {
+   "at": "2026-11-29T19:53:26Z",
+   "subject": "docs(0075): D-241 the thank-you question from the admin, D-242 n8n's content job; TikTok research"
+  },
+  {
+   "at": "2026-12-01T10:54:38Z",
+   "subject": "docs(0076): D-243 publishing by hand on TikTok, Instagram and Pinterest; drafts by Gemini"
+  },
+  {
+   "at": "2026-12-01T11:05:54Z",
+   "subject": "docs(0077): D-244 the marketing cadence, start and languages; the marketing playbook"
+  },
+  {
+   "at": "2026-12-01T11:35:51Z",
+   "subject": "docs(0078): D-244 update, English voice with Arabic subtitles, Friday content session, dates kept"
+  },
+  {
+   "at": "2026-12-01T14:51:08Z",
+   "subject": "feat(0079): waitlist_entries and feedback_entries built (D-245, D-246)"
+  },
+  {
+   "at": "2026-12-01T15:44:52Z",
+   "subject": "feat(0080): the waitlist's public endpoints and \"where did you hear about us\" (D-247, D-248)"
+  },
+  {
+   "at": "2026-12-01T16:04:22Z",
+   "subject": "docs(0081): Turnstile setup guide, Cloudflare account, heard_from optional (D-231, D-235, D-236, D-247)"
+  },
+  {
+   "at": "2026-12-01T21:50:30Z",
+   "subject": "Add SchemaSketch MCP server config"
+  },
+  {
+   "at": "2026-12-02T11:26:52Z",
+   "subject": "docs(0082): Buffer is back with n8n's MCP plan (D-243, D-250), Cloudflare proxy (D-249), hosting confirmed (D-234, D-237)"
+  },
+  {
+   "at": "2026-12-02T12:01:26Z",
+   "subject": "docs(0083): n8n build plan, worldwide audience and channels, drafts with R2 videos (D-243, D-250, D-251)"
+  },
+  {
+   "at": "2026-12-02T13:29:19Z",
+   "subject": "docs(0084): Buffer channels ready, Cloudinary proposed instead of R2, n8n on standby (D-243, D-250)"
+  },
+  {
+   "at": "2026-12-02T18:11:59Z",
+   "subject": "feat(0085): the waitlist e-mails: confirmation, send again, queue, reminder, owner's numbers (D-252)"
+  },
+  {
+   "at": "2026-12-02T19:39:13Z",
+   "subject": "feat(0086): see every table locally before Supabase; the e-mail in the app's look (D-252, D-253, D-254)"
+  },
+  {
+   "at": "2026-12-02T20:04:48Z",
+   "subject": "feat(0087): the project README; the tables as a drawDB diagram; the table review list (D-253, D-255, D-256)"
+  },
+  {
+   "at": "2026-12-02T20:25:06Z",
+   "subject": "feat(0088): English is the default everywhere; the legal drafts in English (D-257, D-258)"
+  },
+  {
+   "at": "2026-12-02T20:44:39Z",
+   "subject": "feat(0089): delete one waitlist entry on request; keep confirmed entries; LICENSE (D-259 to D-262)"
+  },
+  {
+   "at": "2026-12-03T11:01:09Z",
+   "subject": "docs(0090): Render's real price for us, about 14 USD a month (D-234)"
+  },
+  {
+   "at": "2026-12-03T18:59:10Z",
+   "subject": "docs(0091): the host is JPaaS; the domain from Cloudflare; the n8n setup guide (D-263, D-264)"
+  },
+  {
+   "at": "2026-12-03T19:11:08Z",
+   "subject": "docs(0092): the JPaaS guide; n8n in Docker; light posts from 12 December (D-265, D-266)"
+  },
+  {
+   "at": "2026-12-03T19:23:08Z",
+   "subject": "docs(0093): two environments stay; the Cloudflare domain on JPaaS (D-263, D-266)"
+  },
+  {
+   "at": "2026-12-03T20:28:31Z",
+   "subject": "fix(0094): schema_sql keeps the column order of two-column links (GitHub check on PostgreSQL 17)"
+  },
+  {
+   "at": "2026-12-03T20:47:54Z",
+   "subject": "docs(0095): the repository is private (D-262, D-219)"
+  },
+  {
+   "at": "2026-12-03T21:21:15Z",
+   "subject": "docs(0096): reading the private repository; the dashboard and the nightly note (D-267)"
+  },
+  {
+   "at": "2026-12-04T19:49:05Z",
+   "subject": "feat(0097): the app_config admin page by group (D-268)"
+  },
+  {
+   "at": "2026-12-07T16:18:23Z",
+   "subject": "docs(0098): n8n runs, driven through MCP; Qeeva in Latin letters; the standing reminder (D-269, D-270)"
+  },
+  {
+   "at": "2026-12-07T17:19:05Z",
+   "subject": "docs(0099): the video pipeline proposal (D-271)"
+  },
+  {
+   "at": "2026-12-07T17:46:39Z",
+   "subject": "docs(0100): D-271 approved; the video template is built in qeeva-video"
+  },
+  {
+   "at": "2026-12-07T18:16:23Z",
+   "subject": "docs(0101): videos v2: music, sound effects, hooks, light screens (D-272)"
+  },
+  {
+   "at": "2026-12-07T19:20:56Z",
+   "subject": "docs(0102): videos v3: zooming camera, softer sound, voice Heart, recording guide (D-273)"
+  },
+  {
+   "at": "2026-12-07T19:37:56Z",
+   "subject": "docs(0103): his answers on video v3: softer sound, camera kept, music by him (D-273)"
+  },
+  {
+   "at": "2026-12-07T20:00:36Z",
+   "subject": "docs(0104): effects from Wyzowl's SFX Kit, tonal only; an eye-catching sticker (D-274)"
+  },
+  {
+   "at": "2026-12-08T06:56:02Z",
+   "subject": "docs(0105): 1 January 2027 opens the waitlist, not the app (D-275)"
+  },
+  {
+   "at": "2026-12-08T19:07:50Z",
+   "subject": "docs(0106): everything paused; a new QeevaPromo video designed from scratch (D-276)"
+  },
+  {
+   "at": "2026-12-08T19:52:58Z",
+   "subject": "Add progress log workflow for recent commits"
+  },
+  {
+   "at": "2026-12-08T20:13:45Z",
+   "subject": "docs(0107): promo v2: full-frame screen, pauses, male voice (D-277)"
+  },
+  {
+   "at": "2026-12-08T20:24:50Z",
+   "subject": "docs(0108): back to promo v1, D-277 withdrawn (D-278)"
+  },
+  {
+   "at": "2026-12-08T20:34:52Z",
+   "subject": "docs(0109): the promo style is chosen; a second video in hours of work (D-279)"
+  },
+  {
+   "at": "2026-12-08T21:00:13Z",
+   "subject": "docs(0110): the video factory: Claude writes and renders, he approves, Buffer schedules (D-280)"
+  },
+  {
+   "at": "2026-12-09T18:26:55Z",
+   "subject": "docs(0111): patch file names: 3 words, the repository first"
+  },
+  {
+   "at": "2026-12-09T19:02:18Z",
+   "subject": "docs(0112): the video inbox and the review page (D-281)"
+  },
+  {
+   "at": "2026-12-09T19:35:47Z",
+   "subject": "docs(0113): captions start with Qeeva's core line and the link; the review buttons fixed (D-281)"
+  },
+  {
+   "at": "2026-12-09T19:43:54Z",
+   "subject": "docs(0114): test mode, nothing posted until he says; D-270 decided (D-282)"
+  },
+  {
+   "at": "2026-12-09T19:54:32Z",
+   "subject": "docs(0115): captions from the video words; the publisher in test mode (D-281, D-282)"
+  },
+  {
+   "at": "2026-12-09T20:02:13Z",
+   "subject": "docs(0116): the first Cloudinary test passed; the publisher runs hourly in test mode (D-281)"
+  },
+  {
+   "at": "2026-12-09T20:08:41Z",
+   "subject": "docs(0117): captions in English only; the old workflows archived (D-281)"
+  },
+  {
+   "at": "2026-12-11T12:34:58Z",
+   "subject": "docs(0118): the video factory moves to Telegram, GitHub and a Cloudflare Worker (D-283)"
+  },
+  {
+   "at": "2026-12-11T14:22:50Z",
+   "subject": "docs(0119): qeeva-content created; 14 videos a week; n8n review off after the move (D-283)"
+  },
+  {
+   "at": "2026-12-11T17:09:30Z",
+   "subject": "docs(0120): Telegram review v2: stable ids, bold date, clean chat, the calendar (D-284)"
+  },
+  {
+   "at": "2026-12-11T17:12:38Z",
+   "subject": "docs(0121): the bot deploys itself from GitHub (D-285)"
+  },
+  {
+   "at": "2026-12-11T18:04:37Z",
+   "subject": "docs(0122): the factory runs by itself: weekly writer and nightly maker (D-286)"
+  },
+  {
+   "at": "2026-12-11T18:20:50Z",
+   "subject": "docs(0123): his rules from the bot (/rule) and the feedback routes (D-287)"
+  },
+  {
+   "at": "2026-12-11T18:34:22Z",
+   "subject": "docs(0124): /idea, /ideas, /plan and the skill test (D-288)"
+  }
+ ]
+}
